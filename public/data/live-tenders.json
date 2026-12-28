@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-27T14:07:58.251Z",
-  "count": 439,
+  "generated": "2026-12-28T17:24:49.469Z",
+  "count": 437,
   "sources": {
-    "contractsFinder": 439,
+    "contractsFinder": 437,
     "findATender": 0
   },
   "tenders": [
@@ -6554,36 +6554,6 @@
       "deadline": "2026-08-03T23:59:00+01:00",
       "summary": "Utility Broker for the Council",
       "detailedDescription": "Utility Broker for the Council",
-      "region": "",
-      "url": "https://www.contractsfinder.service.gov.uk/notice/undefined",
-      "status": "new",
-      "categories": [],
-      "sirona_fit": null,
-      "source": "Contracts Finder"
-    },
-    {
-      "id": "tender-3",
-      "title": "WHHT - Hemel Endoscopy Project Management (PM) / Cost Management (CM)",
-      "organization": "WEST HERTFORDSHIRE TEACHING HOSPITALS NHS TRUST",
-      "value": 40000,
-      "deadline": "2026-08-31T12:00:00+01:00",
-      "summary": "Hemel Endoscopy Project Management (PM) / Cost Management (CM). Procured as a direct award under the SBS Construction Consultancy Framework SBS10190 Lot 2 (Project Management)",
-      "detailedDescription": "Hemel Endoscopy Project Management (PM) / Cost Management (CM). Procured as a direct award under the SBS Construction Consultancy Framework SBS10190 Lot 2 (Project Management)",
-      "region": "",
-      "url": "https://www.contractsfinder.service.gov.uk/notice/undefined",
-      "status": "new",
-      "categories": [],
-      "sirona_fit": null,
-      "source": "Contracts Finder"
-    },
-    {
-      "id": "tender-4",
-      "title": "HPFT - Oak and Beech VRF replacement, PCSA",
-      "organization": "Hertfordshire Partnership Foundation NHS Trust",
-      "value": 47000,
-      "deadline": "2026-09-30T12:00:00+01:00",
-      "summary": "Oak and Beech VRF replacement, PCSA at Hertfordshire Partnership Foundation NHS Trust. This was awarded via Direct Award Framework Agreement Reference: SBS/18/DT/PZC/9332",
-      "detailedDescription": "Oak and Beech VRF replacement, PCSA at Hertfordshire Partnership Foundation NHS Trust. This was awarded via Direct Award Framework Agreement Reference: SBS/18/DT/PZC/9332",
       "region": "",
       "url": "https://www.contractsfinder.service.gov.uk/notice/undefined",
       "status": "new",
